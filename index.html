@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>SmartTodo | Priority Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo-section">
+                <h1>Taskly</h1>
+            </div>
+            <button class="new-list-btn" onclick="createNewList()">
+            <span>➕</span> Create New List</button>
+            <button class="theme-toggle" onclick="toggleTheme()">
+                <span>🎨</span> Switch Theme
+            </button>
+        </div>
+
+        <div class="lists-container" id="listsContainer"></div>
+        
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
